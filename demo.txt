@@ -1,0 +1,7 @@
+create variable value equals 10
+add 5 to value
+show me value
+repeat 3 times
+    add 1 to value
+end loop
+show me value
